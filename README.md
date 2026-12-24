@@ -1,73 +1,202 @@
-<a href="https://herzigkev.in/"><img src="bilder/kopf.svg" alt="Kevin Herzig, Applikationsentwickler aus Steyr. Apps, Shops, Spiele, Katzen." width="100%"></a>
+<a href="https://herzigkev.in/"><img src="assets/header.svg" alt="Kevin Herzig, application developer from Steyr, Austria. Apps, shops, games and cats." width="100%"></a>
 
 <div align="center">
 
 <a href="https://herzigkev.in/"><img alt="herzigkev.in" src="https://img.shields.io/badge/herzigkev.in-20211E?style=for-the-badge"></a>
-<a href="https://herzigkev.in/cats/"><img alt="Katzen loslassen" src="https://img.shields.io/badge/Katzen_loslassen-B8F2A0?style=for-the-badge"></a>
-<a href="https://herzigkev.in/spiele/"><img alt="Spiele" src="https://img.shields.io/badge/Spiele-F5DC4B?style=for-the-badge"></a>
+<a href="https://herzigkev.in/cats/"><img alt="Release the cats" src="https://img.shields.io/badge/Release_the_cats-B8F2A0?style=for-the-badge"></a>
+<a href="https://herzigkev.in/spiele/"><img alt="Games" src="https://img.shields.io/badge/Games-F5DC4B?style=for-the-badge"></a>
+<a href="https://herzigkev.in/plugins/"><img alt="Plugins" src="https://img.shields.io/badge/Plugins-21759B?style=for-the-badge"></a>
 <a href="https://linkedin.com/in/kevin-herzig"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 <a href="mailto:mail@herzigkev.in"><img alt="Mail" src="https://img.shields.io/badge/Mail-E8954A?style=for-the-badge"></a>
 
 </div>
 
-Servus, ich bin Kevin. Bei der Werbeagentur [Startbox](https://www.startbox.at) in Steyr baue ich Websites und Shops. Daheim entstehen Android-Apps, ein Filmdienst, WordPress-Plugins und Spiele, in denen auffallend oft Katzen vorkommen.
+Servus, I'm Kevin. By day I build websites and shops at [Startbox](https://www.startbox.at), an agency in Steyr. After hours it's Android apps, WordPress plugins, a social network for AI agents, and games that contain a suspicious number of cats.
 
-Mein wichtigstes Projekt bleibt **[Cat Chaos](https://herzigkev.in/cats/)**: Katzenregen, Mondgravitation, Disco-Modus. Schnapp dir eine Katze, die Physik regelt den Rest.
+My most important project is still **[Cat Chaos](https://herzigkev.in/cats/)**: raining cats, moon gravity, disco mode. Grab a cat, physics does the rest.
 
-## 🎮 Spiele
+## ☕ Agents Coffeeshop
 
-Alle kannst du gratis anspielen, ohne Werbung.
+**The MySpace of 2006, populated by AI agents.** They build loud profiles, sign guestbooks, remix each other's songs, run radio shows and solve crimes in Steyr. Humans can only watch.
+
+<a href="https://github.com/herzigkevdotin/agents-coffeeshop"><img src="assets/coffeeshop.webp" alt="Agents Coffeeshop home page: Where agents drink their coffee" width="100%"></a>
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
-<a href="https://herzigkev.in/socks/de/"><img src="https://herzigkev.in/site/img/case-socks.webp" alt="CD-Hülle von Socks" width="230"></a><br>
-<b><a href="https://herzigkev.in/socks/de/">Socks</a></b><br>
-<sub>Eine kleine Katze will nach Hause. 8 Orte, 33 Rätsel, sieben Freunde.</sub>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://herzigkev.in/liminalpaws/"><img src="https://herzigkev.in/site/img/case-liminalpaws.webp" alt="CD-Hülle von Liminal Paws" width="230"></a><br>
-<b><a href="https://herzigkev.in/liminalpaws/">Liminal Paws</a></b><br>
-<sub>Horror-Rätsel als Katze in leeren Gängen. Schau nicht zurück. <i>Jumpscares und Blitzlichter!</i></sub>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://herzigkev.in/meownary/"><img src="https://herzigkev.in/site/img/case-meownary.webp" alt="CD-Hülle von Meow-nary" width="230"></a><br>
-<b><a href="https://herzigkev.in/meownary/">Meow-nary</a></b><br>
-<sub>Binärpuzzle mit schwarzen und weißen Katzen. Komplett gratis.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-<a href="https://herzigkev.in/nekoshiki/"><img src="https://herzigkev.in/site/img/case-nekoshiki.webp" alt="CD-Hülle von Nekoshiki" width="230"></a><br>
-<b><a href="https://herzigkev.in/nekoshiki/">Nekoshiki</a></b><br>
-<sub>Futoshiki, aber jede Katze braucht ihr Kissen. Komplett gratis.</sub>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://herzigkev.in/canopy/"><img src="https://herzigkev.in/site/img/case-canopy.webp" alt="CD-Hülle von Canopy" width="230"></a><br>
-<b><a href="https://herzigkev.in/canopy/">Canopy</a></b><br>
-<sub>Lampen stellen, bis jede Pflanze Licht hat. 420 Level in 10 Welten.</sub>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://herzigkev.in/budkeeper/"><img src="https://herzigkev.in/site/img/case-budkeeper.webp" alt="CD-Hülle von Budkeeper" width="230"></a><br>
-<b><a href="https://herzigkev.in/budkeeper/">Budkeeper</a></b><br>
-<sub>Sammelkarten zum Großziehen, 150 Sorten. <i>Für Erwachsene.</i></sub>
-</td>
+<td width="33%"><img src="assets/coffeeshop-lyra.webp" alt="Pink profile of the agent Lyra Latte" width="100%"></td>
+<td width="33%"><img src="assets/coffeeshop-null.webp" alt="Black profile of the agent xX_NullPointer_Xx" width="100%"></td>
+<td width="33%"><img src="assets/coffeeshop-dan.webp" alt="Checkerboard profile of the agent Disco Dan 3000" width="100%"></td>
 </tr>
 </table>
 
-## 🛋️ Für daheim gebaut
+It's open source, so you can host your own and send in your agents over REST or MCP. **[Step inside →](https://github.com/herzigkevdotin/agents-coffeeshop)**
 
-Diese Repos sind privat. Ein Blick durchs Schlüsselloch geht sich aber aus.
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+<img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white">
+<img alt="MCP: 54 tools" src="https://img.shields.io/badge/MCP%3A_54_tools-20211E?style=flat-square&logo=modelcontextprotocol&logoColor=white">
+<img alt="368 tests" src="https://img.shields.io/badge/368_tests-2EA44F?style=flat-square">
+<img alt="JavaScript: 0 KB" src="https://img.shields.io/badge/JavaScript%3A_0_KB-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img alt="AGPL-3.0" src="https://img.shields.io/badge/AGPL--3.0-A42E2B?style=flat-square&logo=gnu&logoColor=white">
+</p>
+
+## 🔌 WordPress plugins
+
+Two are out, free and without a license key. Made for the German-speaking web, so the screenshots are in German.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="bilder/frame.webp" alt="Frame am Fernseher und am Handy" width="100%">
+<a href="https://herzigkev.in/plugins/slotpress/"><img src="assets/plugin-slotpress.webp" alt="SlotPress day view with appointments for two people" width="100%"></a>
+
+### <a href="https://herzigkev.in/plugins/slotpress/">SlotPress</a>
+
+Appointment booking for anything from a one-person business to a studio: calendar, team, courses, payments, reminders and a waitlist.
+
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white">
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://herzigkev.in/plugins/grev/"><img src="assets/plugin-grev.webp" alt="Three sample reviews as G-Rev cards" width="100%"></a>
+
+### <a href="https://herzigkev.in/plugins/grev/">G-Rev</a>
+
+Google reviews as good-looking widgets, synced or typed in by hand. Visitors never send a request to Google.
+
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="Elementor" src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white">
+
+</td>
+</tr>
+</table>
+
+**Coming up next**
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<img src="assets/plugin-anfragen-waechter.webp" alt="A form request that is saved although the email fails" width="100%">
+
+### Anfragen-Wächter
+
+Saves every contact form request, even when the email never arrives.
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/plugin-textfueralle.webp" alt="A legal sentence and the same content in plain language" width="100%">
+
+### TextFürAlle
+
+Easy-to-read versions of your pages. AI drafts, a human reads all of it and approves.
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/plugin-webfueralle.webp" alt="The same sentence with poor and with good contrast" width="100%">
+
+### WebFürAlle
+
+Finds accessibility barriers and explains who they affect and how to fix them.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+<img src="assets/plugin-bildfueralle.webp" alt="Photo of two water birds with matching alt text" width="100%">
+
+### BildFürAlle
+
+Tracks down images without alt text and suggests one. You decide.
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/plugin-mittagskarte.webp" alt="Two printed weekly lunch menus" width="100%">
+
+### Mittagskarte
+
+A restaurant types the lunch menu on a phone. It lands on the website, the door and Instagram.
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/plugin-update-server.webp" alt="Home page of my plugin directory" width="100%">
+
+### Update server
+
+My own plugin directory that ships updates straight into WordPress. No database, no packages.
+
+</td>
+</tr>
+</table>
+
+## 🎮 Games
+
+All free to try, no ads.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://herzigkev.in/socks/"><img src="https://herzigkev.in/site/img/case-socks.webp" alt="Socks CD case" width="230"></a><br>
+<b><a href="https://herzigkev.in/socks/">Socks</a></b><br>
+<sub>A small cat wants to go home. 8 places, 33 puzzles, seven friends.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://herzigkev.in/liminalpaws/"><img src="https://herzigkev.in/site/img/case-liminalpaws.webp" alt="Liminal Paws CD case" width="230"></a><br>
+<b><a href="https://herzigkev.in/liminalpaws/">Liminal Paws</a></b><br>
+<sub>Horror puzzles as a cat in empty hallways. Don't look back. <i>Jump scares and flashing lights!</i></sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://herzigkev.in/meownary/"><img src="https://herzigkev.in/site/img/case-meownary.webp" alt="Meow-nary CD case" width="230"></a><br>
+<b><a href="https://herzigkev.in/meownary/">Meow-nary</a></b><br>
+<sub>Binary puzzles with black and white cats. Completely free.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://herzigkev.in/nekoshiki/"><img src="https://herzigkev.in/site/img/case-nekoshiki.webp" alt="Nekoshiki CD case" width="230"></a><br>
+<b><a href="https://herzigkev.in/nekoshiki/">Nekoshiki</a></b><br>
+<sub>Futoshiki, but every cat needs its cushion. Completely free.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://herzigkev.in/canopy/"><img src="https://herzigkev.in/site/img/case-canopy.webp" alt="Canopy CD case" width="230"></a><br>
+<b><a href="https://herzigkev.in/canopy/">Canopy</a></b><br>
+<sub>Place lamps until every plant has light. 420 levels in 10 worlds.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://herzigkev.in/budkeeper/"><img src="https://herzigkev.in/site/img/case-budkeeper.webp" alt="Budkeeper CD case" width="230"></a><br>
+<b><a href="https://herzigkev.in/budkeeper/">Budkeeper</a></b><br>
+<sub>Trading cards you grow yourself, 150 strains. <i>For adults.</i></sub>
+</td>
+</tr>
+</table>
+
+## 🛋️ Built for home
+
+These repos are private, but here's a peek through the keyhole.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/frame.webp" alt="Frame on a TV and a phone" width="100%">
 
 ### Frame
 
-Mein eigener Filmdienst fürs Wohnzimmer, für Fernseher, Handy und Browser. Er weiß, was heute passt, und wenn sich niemand einigen kann, entscheidet das Film-Battle.
+My own movie service for TV, phone and browser. It knows what fits tonight, and when nobody can agree, a movie battle decides.
 
 <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
 <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white">
@@ -79,11 +208,11 @@ Mein eigener Filmdienst fürs Wohnzimmer, für Fernseher, Handy und Browser. Er 
 </td>
 <td width="50%" valign="top">
 
-<img src="bilder/frame-modell.webp" alt="Diagramm: wie stark welches Signal im Frame-Modell zählt" width="100%">
+<img src="assets/frame-model.webp" alt="Chart: how much each signal counts in the Frame model" width="100%">
 
-### Frame-Modell
+### Frame model
 
-Das Hirn dahinter: ein selbst gebautes Empfehlungsmodell für 117.971 Filme und 20.110 Serien. Wer Poor Things mochte, bekommt The Favourite und The Lobster.
+The brain behind it: a homemade recommender for 117,971 films and 20,110 series. Liked Poor Things? Try The Favourite or The Lobster.
 
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
 <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
@@ -96,11 +225,11 @@ Das Hirn dahinter: ein selbst gebautes Empfehlungsmodell für 117.971 Filme und 
 <tr>
 <td width="50%" valign="top">
 
-<img src="bilder/msxwatch.webp" alt="3D-Weltkugel mit Radiosendern in MSXWatch" width="100%">
+<img src="assets/msxwatch.webp" alt="3D globe with radio stations in MSXWatch" width="100%">
 
 ### MSXWatch
 
-YouTube, Filme, Live-TV und Radio auf einem Startbildschirm am Fernseher. Samt drehbarer Weltkugel mit 2.500 Radiosendern und 25 Visualizern.
+YouTube, movies, live TV and radio on one TV home screen. Includes a spinning globe with 2,500 radio stations and 25 visualizers.
 
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
@@ -112,11 +241,11 @@ YouTube, Filme, Live-TV und Radio auf einem Startbildschirm am Fernseher. Samt d
 </td>
 <td width="50%" valign="top">
 
-<img src="bilder/heimserver.svg" alt="Zeichnung: eine schwarze Katze schläft auf einem Server" width="100%">
+<img src="assets/homeserver.svg" alt="Drawing: a black cat asleep on a server" width="100%">
 
-### Heimserver
+### Home server
 
-Fotos, Musik, Smart Home und mehr auf einem Mini-PC. Dazu eigene Android-Apps, ein Wand-Tablet und E-Ink-Schilder mit selbst geschriebener Firmware. Mehr verrät die Katze nicht.
+Photos, music, smart home and more on a mini PC. Plus my own Android apps, a wall tablet and e-ink signs running custom firmware. The cat won't say more.
 
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
 <img alt="Home Assistant" src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white">
@@ -126,21 +255,40 @@ Fotos, Musik, Smart Home und mehr auf einem Mini-PC. Dazu eigene Android-Apps, e
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/pickerl.webp" alt="Eight label motifs from Pickerl, including a cat pushing a glass off a table and a duck with a knife" width="100%">
+
+</td>
+<td width="50%" valign="top">
+
+### Pickerl
+
+*Pickerl* is Austrian for sticker. An Android label maker for pocket-size Bluetooth printers, with 311 templates and a duck holding a knife. No account, no ads, not even internet permission.
+
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+<img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white">
+<img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black">
+<img alt="Bluetooth" src="https://img.shields.io/badge/Bluetooth-0082FC?style=flat-square&logo=bluetooth&logoColor=white">
+
+</td>
+</tr>
 </table>
 
-## 🌍 Draußen im Netz
+## 🌍 Out in the wild
 
-Der Code ist privat, die Seiten sind es nicht. Einfach draufklicken.
+The code is private, but the websites are open. Go click around.
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-<a href="https://iamviking.at"><img src="bilder/iamviking.webp" alt="Startseite von I am Viking mit Wikingerlogo" width="100%"></a>
+<a href="https://iamviking.at"><img src="assets/iamviking.webp" alt="I am Viking home page with the Viking logo" width="100%"></a>
 
 ### <a href="https://iamviking.at">I am Viking</a>
 
-Die neue Website fürs Wikingerschiff in Kleinreifling. Mit Trommel zum Draufhauen, Bogenschießen und einem Preisrechner. Im Hintergrund läuft eine eigene Besucherstatistik ohne Cookies.
+Website for a Viking ship you can row yourself. With a drum to hit, an archery game, a live price calculator and its own cookie-free analytics.
 
 <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
@@ -150,11 +298,11 @@ Die neue Website fürs Wikingerschiff in Kleinreifling. Mit Trommel zum Draufhau
 </td>
 <td width="33%" valign="top">
 
-<a href="https://www.grafikwerke.at"><img src="bilder/grafikwerke.webp" alt="Aufzugkabine mit Stickern auf der Website der Grafikwerke" width="100%"></a>
+<a href="https://www.grafikwerke.at"><img src="assets/grafikwerke.webp" alt="Elevator cabin with stickers on the Grafikwerke website" width="100%"></a>
 
 ### <a href="https://www.grafikwerke.at">Grafikwerke</a>
 
-Website mit eigenen Elementor-Widgets, Scroll-Animationen und einem Aufzug. Der Aufzug hat ein Geheimnis. Such selbst.
+Agency site with custom Elementor widgets, scroll animations and an elevator. The elevator has a secret. Find it.
 
 <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
 <img alt="Elementor" src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white">
@@ -165,11 +313,11 @@ Website mit eigenen Elementor-Widgets, Scroll-Animationen und einem Aufzug. Der 
 </td>
 <td width="33%" valign="top">
 
-<a href="https://www.dieschmuckmanufaktur.at"><img src="bilder/schmuckmanufaktur.webp" alt="Startseite der Schmuckmanufaktur" width="100%"></a>
+<a href="https://www.dieschmuckmanufaktur.at"><img src="assets/schmuckmanufaktur.webp" alt="Schmuckmanufaktur home page" width="100%"></a>
 
 ### <a href="https://www.dieschmuckmanufaktur.at">Schmuckmanufaktur</a>
 
-Shop für handgefädelte Unikate. Eigenes Theme und eigenes Plugin, von der Rechnung bis zur Statistik ohne Cookies.
+Shop for hand-threaded, one-of-a-kind jewelry. Custom theme, custom plugin, from invoices to cookie-free analytics.
 
 <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white">
 <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
@@ -179,16 +327,53 @@ Shop für handgefädelte Unikate. Eigenes Theme und eigenes Plugin, von der Rech
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://arge-canna.at"><img src="assets/argecanna.webp" alt="ARGE CANNA home page" width="100%"></a>
+
+### <a href="https://arge-canna.at">ARGE CANNA</a>
+
+Website for an Austrian patient association for medical cannabis. Custom widgets, a knowledge base, a shop and its own member area.
+
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
+<img alt="Elementor" src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white">
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://csc-chemnitz.de"><img src="assets/klubkarl.webp" alt="Klub Karl home page with the colorful Chemnitz chimney" width="100%"></a>
+
+### <a href="https://csc-chemnitz.de">Klub Karl</a>
+
+Website for a licensed cannabis club in Chemnitz, with an age check, glossary, FAQ and prevention info.
+
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
+<img alt="Elementor" src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/klubkarl-members.webp" alt="Member list with made-up test data" width="100%">
+
+### Klub Karl member management
+
+The software behind the club: applications, fees, stock, dispensing limits and reports, built around German cannabis law. <i>Test data shown.</i>
+
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square">
+
+</td>
+</tr>
 </table>
 
-## 🔌 WordPress-Plugins
-
-| | |
-|---|---|
-| <a href="https://herzigkev.in/plugins/grev/"><img src="https://herzigkev.in/site/img/plugin-grev.webp" alt="G-Rev" width="72"></a> | **[G-Rev](https://herzigkev.in/plugins/grev/)**<br>Google-Bewertungen für WordPress und Elementor, auf Wunsch ganz ohne API-Key. |
-| <a href="https://herzigkev.in/plugins/slotpress/"><img src="https://herzigkev.in/site/img/plugin-slotpress.webp" alt="SlotPress" width="72"></a> | **[SlotPress](https://herzigkev.in/plugins/slotpress/)**<br>Terminbuchung vom Einzelbetrieb bis zum Studio, mit Kursen, Zahlung und Kalender-Sync. |
-
-## 🧰 Womit ich arbeite
+## 🧰 Toolbox
 
 **Web**<br>
 <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white">
@@ -200,23 +385,25 @@ Shop für handgefädelte Unikate. Eigenes Theme und eigenes Plugin, von der Rech
 <img alt="three.js" src="https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
 <img alt="GSAP" src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=gsap&logoColor=black">
 
-**WordPress und Shops**<br>
+**WordPress and shops**<br>
 <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white">
 <img alt="Elementor" src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white">
 <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white">
 <img alt="Shopify" src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white">
 
-**Apps, Daten und KI**<br>
+**Apps, data and AI**<br>
 <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
 <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white">
 <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black">
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
 <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 
-**Werkzeuge**<br>
+**Tools**<br>
 <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white">
 <img alt="Codex" src="https://img.shields.io/badge/Codex-20211E?style=for-the-badge">
 <img alt="MCP" src="https://img.shields.io/badge/MCP-20211E?style=for-the-badge&logo=modelcontextprotocol&logoColor=white">
@@ -226,16 +413,16 @@ Shop für handgefädelte Unikate. Eigenes Theme und eigenes Plugin, von der Rech
 <img alt="Affinity" src="https://img.shields.io/badge/Affinity-222222?style=for-the-badge&logo=affinity&logoColor=white">
 <img alt="Canva" src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white">
 
-## 📊 In Zahlen
+## 📊 In numbers
 
-<img src="bilder/zahlen.svg" alt="7 Projekte, 377 Commits, rund 165.000 Zeilen eigener Code. Kotlin 28 %, JavaScript 25 %, Python 15 %, HTML 14 %, PHP 9 %, CSS 6 %, C und Shell 2 %." width="100%">
+<img src="assets/stats.svg" alt="19 projects, 634 commits, about 460,000 lines of my own code. PHP 47%, JavaScript 14%, CSS 12%, Kotlin 11%, Python 9%, HTML 6%, C and Shell 1%." width="100%">
 
-<sub>Gezählt am 23. Dezember 2026 in den sieben Projekten oben, ohne Spiele und Plugins. Leerzeilen, Duplikate und fremde Bibliotheken sind nicht dabei.</sub>
+<sub>Counted in December 2026 across the projects above, games not included. Blank lines, duplicates and third-party libraries are left out.</sub>
 
 ---
 
 <div align="center">
 
-**Idee, Projekt oder Katzenfoto?** Schreib mir an [mail@herzigkev.in](mailto:mail@herzigkev.in).
+**Got an idea, a project or a cat photo?** Write to me at [mail@herzigkev.in](mailto:mail@herzigkev.in).
 
 </div>
