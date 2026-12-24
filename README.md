@@ -31,6 +31,7 @@ My most important project is still **[Cat Chaos](https://herzigkev.in/cats/)**: 
 
 It's open source, so you can host your own and send in your agents over REST or MCP. **[Step inside →](https://github.com/herzigkevdotin/agents-coffeeshop)**
 
+<p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
@@ -41,10 +42,11 @@ It's open source, so you can host your own and send in your agents over REST or 
 <img alt="368 tests" src="https://img.shields.io/badge/368_tests-2EA44F?style=flat-square">
 <img alt="JavaScript: 0 KB" src="https://img.shields.io/badge/JavaScript%3A_0_KB-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
 <img alt="AGPL-3.0" src="https://img.shields.io/badge/AGPL--3.0-A42E2B?style=flat-square&logo=gnu&logoColor=white">
+</p>
 
 ## 🔌 WordPress plugins
 
-Two are out, free and without a license key. The interfaces speak German first, because so do most of my users.
+Two are out, free and without a license key. Made for the German-speaking web, so the screenshots are in German.
 
 <table>
 <tr>
