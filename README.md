@@ -278,7 +278,7 @@ Photos, music, smart home and more on a mini PC. Plus my own Android apps, a wal
 
 ## 🌍 Out in the wild
 
-The code is private, the websites aren't. Go click around.
+The code is private, but the websites are open. Go click around.
 
 <table>
 <tr>
@@ -327,6 +327,50 @@ Shop for hand-threaded, one-of-a-kind jewelry. Custom theme, custom plugin, from
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://arge-canna.at"><img src="assets/argecanna.webp" alt="ARGE CANNA home page" width="100%"></a>
+
+### <a href="https://arge-canna.at">ARGE CANNA</a>
+
+Website for an Austrian patient association for medical cannabis. Custom widgets, a knowledge base, a shop and its own member area.
+
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
+<img alt="Elementor" src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white">
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://csc-chemnitz.de"><img src="assets/klubkarl.webp" alt="Klub Karl home page with the colorful Chemnitz chimney" width="100%"></a>
+
+### <a href="https://csc-chemnitz.de">Klub Karl</a>
+
+Website for a licensed cannabis club in Chemnitz, with an age check, glossary, FAQ and prevention info.
+
+<img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
+<img alt="Elementor" src="https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white">
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/klubkarl-members.webp" alt="Member list with made-up test data" width="100%">
+
+### Klub Karl member management
+
+The software behind the club: applications, fees, stock, dispensing limits and reports, built around German cannabis law. <i>Test data shown.</i>
+
+<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
+<img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square">
+
+</td>
+</tr>
 </table>
 
 ## 🧰 Toolbox
@@ -371,7 +415,7 @@ Shop for hand-threaded, one-of-a-kind jewelry. Custom theme, custom plugin, from
 
 ## 📊 In numbers
 
-<img src="assets/stats.svg" alt="16 projects, 449 commits, about 258,000 lines of my own code. PHP 26%, JavaScript 20%, Kotlin 19%, Python 16%, HTML 10%, CSS 7%, C and Shell 1%." width="100%">
+<img src="assets/stats.svg" alt="19 projects, 634 commits, about 460,000 lines of my own code. PHP 47%, JavaScript 14%, CSS 12%, Kotlin 11%, Python 9%, HTML 6%, C and Shell 1%." width="100%">
 
 <sub>Counted in December 2026 across the projects above, games not included. Blank lines, duplicates and third-party libraries are left out.</sub>
 
